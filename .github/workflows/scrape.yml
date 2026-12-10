@@ -1,0 +1,20 @@
+name: Scrape feeds
+on:
+  schedule:
+    - cron: '*/30 * * * *'   # every 30 min (GitHub may delay runs)
+  workflow_dispatch:          # manual run button
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm install
+      - run: npm run scrape
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
