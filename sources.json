@@ -1,0 +1,9 @@
+[
+  { "name": "Example AZ Tech News", "type": "rss", "url": "https://example.az/feed", "lang": "az" },
+  { "name": "Google News: startap futbol", "type": "rss",
+    "url": "https://news.google.com/rss/search?q=startap+futbol&hl=az&gl=AZ&ceid=AZ:az", "lang": "az" },
+  { "name": "Google News: Azerbaijan startup football", "type": "rss",
+    "url": "https://news.google.com/rss/search?q=Azerbaijan+startup+football&hl=en&gl=AZ&ceid=AZ:en", "lang": "en" },
+  { "name": "Google News: стартап футбол Азербайджан", "type": "rss",
+    "url": "https://news.google.com/rss/search?q=стартап+футбол+Азербайджан&hl=ru&gl=AZ&ceid=AZ:ru", "lang": "ru" }
+]

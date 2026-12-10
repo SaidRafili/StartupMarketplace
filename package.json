@@ -1,0 +1,10 @@
+{
+  "name": "az-startup-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": { "scrape": "node scraper/scrape.mjs" },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "rss-parser": "^3.13.0"
+  }
+}
