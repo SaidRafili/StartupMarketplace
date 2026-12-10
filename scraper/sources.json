@@ -1,9 +1,412 @@
 [
-  { "name": "Example AZ Tech News", "type": "rss", "url": "https://example.az/feed", "lang": "az" },
-  { "name": "Google News: startap futbol", "type": "rss",
-    "url": "https://news.google.com/rss/search?q=startap+futbol&hl=az&gl=AZ&ceid=AZ:az", "lang": "az" },
-  { "name": "Google News: Azerbaijan startup football", "type": "rss",
-    "url": "https://news.google.com/rss/search?q=Azerbaijan+startup+football&hl=en&gl=AZ&ceid=AZ:en", "lang": "en" },
-  { "name": "Google News: стартап футбол Азербайджан", "type": "rss",
-    "url": "https://news.google.com/rss/search?q=стартап+футбол+Азербайджан&hl=ru&gl=AZ&ceid=AZ:ru", "lang": "ru" }
+ {
+  "name": "startup.az",
+  "url": "https://startup.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "tedroid",
+  "url": "https://tedroid.com/tag/azerbaycan",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "tech.az",
+  "url": "https://tech.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "alt404 startap",
+  "url": "https://alt404.com/startap",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Digital Business KZ",
+  "url": "https://digitalbusiness.kz/tag/azerbajdzhan/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "The Tech KZ",
+  "url": "https://the-tech.kz/tag/azerbajdzhan/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "work.az startups",
+  "url": "https://www.work.az/bloqlar/azerbaycanin-en-maraqli-startuplari",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Enterprise Azerbaijan",
+  "url": "https://enterpriseazerbaijan.gov.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "SMB Agency",
+  "url": "https://www.smb.gov.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "IDDA",
+  "url": "https://idda.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Azerstartup",
+  "url": "https://azerstartup.com/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Technote",
+  "url": "https://technote.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Tokhum",
+  "url": "https://tokhum.com/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Incubator.az",
+  "url": "https://incubator.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Social Innovation Lab",
+  "url": "https://www.socialinnovationlab.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "AI Hub",
+  "url": "https://ai-hub.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Innovation Atlas",
+  "url": "https://innovationatlas.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Invest SMB",
+  "url": "https://invest.smb.gov.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "IDDA Awards",
+  "url": "https://awards.idda.az/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Seeder",
+  "url": "https://seeder.so/",
+  "type": "auto",
+  "focus": true,
+  "enabled": true
+ },
+ {
+  "name": "Trend",
+  "url": "https://trend.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "AzerNews",
+  "url": "https://www.azernews.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Report.az",
+  "url": "https://report.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "AzVision",
+  "url": "https://azvision.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Valyuta.az",
+  "url": "https://valyuta.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Minval",
+  "url": "https://minval.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Texnoxəbər",
+  "url": "https://techxebər.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Turkic World",
+  "url": "https://turkic.world/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "UG News",
+  "url": "https://ug.news/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Media.az",
+  "url": "https://media.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "E-Reforms",
+  "url": "https://ereforms.gov.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "UNEC News",
+  "url": "https://news.unec.edu.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "EDF",
+  "url": "https://edf.gov.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "ASK",
+  "url": "https://ask.org.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "AZPROMO",
+  "url": "https://www.azpromo.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Plat.az",
+  "url": "https://www.plat.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Oxu.az",
+  "url": "https://oxu.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "AZERTAC",
+  "url": "https://azertag.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Qafqazinfo",
+  "url": "https://qafqazinfo.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Radoxo",
+  "url": "https://radoxo.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Vergiler.az",
+  "url": "https://vergiler.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Xalq Qazeti",
+  "url": "https://xalqqazeti.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Economy Ministry",
+  "url": "https://economy.gov.az/",
+  "type": "auto",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "StartupBlink",
+  "url": "https://www.startupblink.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Failory Azerbaijan",
+  "url": "https://www.failory.com/startups/azerbaijan",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Tracxn",
+  "url": "https://tracxn.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Seedtable",
+  "url": "https://seedtable.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "StartupRanking",
+  "url": "https://www.startupranking.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Dealroom",
+  "url": "https://dealroom.co/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Stanbase",
+  "url": "https://stanbase.tech/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Crustdata",
+  "url": "https://profiles.crustdata.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Muck Rack",
+  "url": "https://muckrack.com/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Zenodo",
+  "url": "https://zenodo.org/",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Wikipedia list",
+  "url": "https://az.m.wikipedia.org/wiki/Azərbaycan_startaplarının_siyahısı",
+  "type": "auto",
+  "focus": false,
+  "enabled": false,
+  "note": "reference database; often blocks bots or needs an API. Enable only after checking its terms"
+ },
+ {
+  "name": "Google News: startap futbol",
+  "url": "https://news.google.com/rss/search?q=startap+futbol&hl=az&gl=AZ&ceid=AZ:az",
+  "type": "rss",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Google News: Azerbaijan startup football",
+  "url": "https://news.google.com/rss/search?q=Azerbaijan+startup+football&hl=en&gl=AZ&ceid=AZ:en",
+  "type": "rss",
+  "focus": false,
+  "enabled": true
+ },
+ {
+  "name": "Google News: стартап футбол Азербайджан",
+  "url": "https://news.google.com/rss/search?q=стартап+футбол+Азербайджан&hl=ru&gl=AZ&ceid=AZ:ru",
+  "type": "rss",
+  "focus": false,
+  "enabled": true
+ }
 ]

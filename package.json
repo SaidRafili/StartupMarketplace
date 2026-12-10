@@ -6,10 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "scrape": "node scraper/scrape.mjs"
+    "scrape": "node scraper/scrape.mjs && node scraper/enrich.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^0.10.4",
+    "cheerio": "^1.0.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

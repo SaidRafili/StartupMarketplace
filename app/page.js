@@ -53,16 +53,17 @@ export default async function Home({ searchParams }) {
             <time className="when" dateTime={new Date(it.published_at || it.scraped_at).toISOString()}>{ago(it.published_at || it.scraped_at)}</time>
             <div className="what">
               <h2><a href={it.url} target="_blank" rel="noopener noreferrer">{it.title}</a></h2>
-              {it.snippet && <p>{it.snippet}</p>}
+              {(it.ai_summary || it.snippet) && <p>{it.ai_summary || it.snippet}</p>}
               <div className="meta">
                 <span className="src">{it.source}</span>
+                {it.ai_summary && <span className="ai">AI summary</span>}
                 {it.tags.filter((t) => TAG_LABEL[t]).map((t) => <span key={t} className={`tag ${t}`}>{TAG_LABEL[t]}</span>)}
               </div>
             </div>
           </li>
         ))}
       </ol>
-      <footer className="foot">Each item links to its original publisher. Only headlines and short previews are shown.</footer>
+      <footer className="foot">Each item links to its original publisher. Headlines and short previews only. Summaries are written by AI and can contain mistakes, so check the original.</footer>
     </main>
   );
 }
